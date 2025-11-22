@@ -16,8 +16,6 @@ From the main window, select **Editors → Palette**
 
 ## The Seven Palettes
 
-[SCREENSHOT: All 7 palettes]
-
 * **Map 1** - First level colors
 * **Map 2** - Second level colors
 * **Map 3** - Third level colors
@@ -35,8 +33,6 @@ Click any color swatch to edit it.
 <img width="354" height="430" alt="image" src="https://github.com/user-attachments/assets/80c148e2-bb93-4f3f-82fb-389f6b0ffbd0" />
 
 ### RGB Sliders
-
-[SCREENSHOT: RGB sliders]
 
 Adjust three sliders:
 * **Red** - 0 to 7 (3-bit)
