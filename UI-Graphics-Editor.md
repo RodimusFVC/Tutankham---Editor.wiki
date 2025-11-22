@@ -190,14 +190,6 @@ Change text to personalize your hack:
 * Add "Modified by..."
 * Custom credits
 
-### Themed Borders
-
-Redesign banners to match a new theme:
-* Space theme
-* Horror theme
-* Pixel art style
-* Minimalist design
-
 ### Custom Icons
 
 Replace icons with alternatives:
@@ -237,29 +229,6 @@ Test in MAME to see:
 * HUD elements during play
 * Stage transition screens
 * Copyright notice timing
-
-## Common Issues
-
-### Text Unreadable
-
-* **Too thin** - Use thicker strokes
-* **Low contrast** - Choose distinct colors
-* **Too small** - Simplify letter forms
-
-### Graphic Cut Off
-
-* **Wrong dimensions** - Respect original size limits
-* **Positioning** - Design for actual display area
-
-### Color Issues
-
-* **Wrong palette** - Verify correct palette selection
-* **Color 0 confusion** - Background must be color 0
-
-### File Size
-
-* **ROM overflow** - Stay within original byte limits
-* **Compression** - Game doesn't compress graphics
 
 ## Tips
 
